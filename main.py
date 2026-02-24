@@ -19,7 +19,6 @@ import ui
 config.setup_page()           # Streamlit page config
 config.init_session_state()   # Initialize session state
 db.ensure_tables()            # Ensure database tables exist
-
 # Apply global premium theme
 ui.apply_premium_dashboard_theme()
 
